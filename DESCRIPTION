@@ -1,8 +1,8 @@
 Package: CompositionalRF
 Type: Package
 Title: Multivariate Random Forest with Compositional Responses
-Version: 1.6
-Date: 2026-02-28
+Version: 1.7
+Date: 2026-09-10
 Authors@R: c( person("Michail", "Tsagris", role = c("aut", "cre"), email = "mtsagris@uoc.gr"),
              person("Christos", "Adam", role = c("aut"), email = "pada4m4@gmail.com") )
 Maintainer: Michail Tsagris <mtsagris@uoc.gr>
