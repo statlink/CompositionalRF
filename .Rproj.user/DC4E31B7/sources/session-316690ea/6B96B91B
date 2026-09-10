@@ -1,26 +1,26 @@
 {
-    "id": "D934F45A",
-    "path": "~/GitHub/CompositionalRF/R/alfa.comp.rf.R",
-    "project_path": "R/alfa.comp.rf.R",
+    "id": "6B96B91B",
+    "path": "~/GitHub/CompositionalRF/R/cv.alfacomprf.R",
+    "project_path": "R/cv.alfacomprf.R",
     "type": "r_source",
     "hash": "0",
     "contents": "",
     "dirty": false,
-    "created": 1789043963190.0,
+    "created": 1789044887770.0,
     "source_on_save": false,
     "relative_order": 1,
     "properties": {
         "source_window_id": "",
         "Source": "Source",
-        "cursorPosition": "24,106",
-        "scrollLine": "8"
+        "cursorPosition": "10,0",
+        "scrollLine": "33"
     },
     "folds": "",
-    "lastKnownWriteTime": 1789044308,
+    "lastKnownWriteTime": 1789045107,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1789044308034,
+    "last_content_update": 1789045107,
     "read_only": false,
     "read_only_alternatives": []
 }
